@@ -1,0 +1,40 @@
+# SHORTS V13.1 RUNLOG
+
+## 2026-11-28 parent session fUHpjDpBdOFRT6Jm
+
+- PR #27 (`8e45a3b`): `shorts-opp.js` V13.1 20-indicator score, AIR 19-country DB, M1–M5 comparison, channel-type classifier, sector K/n & competition, 13 sort menus (hero + main gallery default `h_opp`), TOP20 production list, new/low-sub TOP100, provisional TOP100, country/language table.
+- PR #28: performance fix (row cache, channel-type memo), ease-audit 29 rows (part A + B), docs.
+
+### Data added (all reused existing collected-v7.json 3,820 videos; no full re-collection)
+| File | Rows | Source | Kind |
+|---|---|---|---|
+| air-country-rpm.json | 19 AIR countries (all values match air.io page, published/updated 2026-11-11, period not stated), 6 extra countries (no measured Shorts RPM; modeled/all-format values shown as reference only, not used), 25 PPP rows (World Bank 2025, AE 2024, TW IMF) , AIR niche rows (2026-09-17) | air.io, World Bank | measured source values |
+| product-evidence.json | 28 fields: stage 1.0×1, 0.75×1, 0.5×16, 0.25×4, null×6 | web search (not page-verified) | reference |
+| ease-audit.json | 29 video observations (10-item 0/1/2), 5–8 frames each | public Shorts viewing | assumed (not pilot) |
+| compare-sites.json | 72 rows, 24 channels × Nox/Vling/vidIQ, 66 with values | public site screens | site estimates, not payouts |
+
+### Indicator status (per video, computed live)
+- Always computable when public counts exist: #7, #8, #12, #13, #14, #20.
+- Sector-level (sample): #15 K/n (n≥5), #16 competition, #17 global (D/R/C, E unknown), #18 purchasing power (PPP only, conversion unknown).
+- #5 product stage: sector mapping from product-evidence.json.
+- #3 AI ease & #2/#19 work time: only videos/channels with ease-audit observation.
+- #1: settlement if any, else scenario (assumed).
+- #4: needs ≥10 videos in channel sample.
+- #6 real monetization days: not public → null; YPP projection shown separately.
+- #9 D7 and #11 real VPH: null without timed observations (reference shown separately).
+
+### Tier counts on hero TOP30 (public page check 2026-11-28)
+- 근거 충족 3 · 추가 검증 16 · 잠정 11; top A 55.6 / W 83%.
+
+### Known limits
+- Market = title language (KR/JP); English titles get no country RPM.
+- Channel type = keyword + metadata (+ observed ad overrides), not final.
+- Production TOP20 still includes re-edit channels (marked as risk when observed).
+- Ease-audit targets were matched to fields by keyword; about 4/14 (part A) and several in part B do not fit their field topic.
+- No new video collection this run (target 35→100→… per field not started).
+
+### Next
+1. Timed observations (D1/D7/VPH) for top-100 candidates to fill #9/#11.
+2. Ease-audit for top-20 production fields' leading channels (3 videos each) with correct field match.
+3. New collection per priority field (35 per field first), dedupe by video/channel ID.
+4. Channel-type manual check for top-100 opportunity channels.
