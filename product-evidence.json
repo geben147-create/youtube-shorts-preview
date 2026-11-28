@@ -1,0 +1,838 @@
+[
+  {
+    "field": "senior personal finance",
+    "stage": 0.5,
+    "products": [
+      "online course",
+      "digital products (PDF/ebook, templates)",
+      "affiliate",
+      "sponsorship",
+      "channel membership"
+    ],
+    "evidence": [
+      {
+        "url": "https://www.businessinsider.com/how-youtube-creator-made-course-then-marketed-and-sold-it-2021-4",
+        "what": "Erika Kullberg (personal finance/legal YouTuber) $500 course, 100+ enrolled, $36,000+ earned; sales verified by Insider with documents",
+        "country": "US",
+        "date": "2021-04-06"
+      },
+      {
+        "url": "https://www.businessinsider.com/create-content-online-monetization-partnerships-budget-finance-tiktok-youtube-2026-1",
+        "what": "Personal finance creator reports $1M+ from digital products (expense tracker, FI calculator)",
+        "country": "US",
+        "date": "2026-01-23"
+      },
+      {
+        "url": "https://sekin.in/millennial-millionaire-how-graham-stephans-youtube-business-reached-the-6-million-mark",
+        "what": "Graham Stephan: 2020 earnings ~ $3M ads, remainder courses + affiliate (secondary report); course page $497",
+        "country": "US",
+        "date": "2026-09-28"
+      },
+      {
+        "url": "https://brunch.co.kr/@4cbcb40265ad427/420",
+        "what": "KR guide: retirement-finance PDF ebooks/lectures suggested for 50-60s YouTubers (guide only, no sales data)",
+        "country": "KR",
+        "date": "2025-11-02"
+      }
+    ],
+    "audience_evidence": "JP Evely x Dentsu 2026 (kamui tracker): 1,835 channels with 5万+ subs have 70%+ viewers aged 45+; 45+ prefer health/fitness, finance/investing, cooking, education, news; 45+ men skew to cars/bikes, DIY, news commentary, Showa retro/history; 45+ women to beauty, lifestyle, health (https://prtimes.jp/main/html/rd/p/000000237.000021986.html); JP Halmek 2025: 50+ women YouTube top genres = cooking, concerts, health/medical (#3); money topics (pension, investing, inheritance) included in list (https://www.halmek-holdings.co.jp/news/insights/2025/v0ou9er_sy). No channel-level 40-60s male data found for senior-finance channels specifically.",
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "Finance is generally ad-friendly; no restriction found."
+    },
+    "note": "Sales evidence is from general personal finance (US), not senior-specific channels. Senior-specific product sales not found; KR/JP senior finance sales pages not checked."
+  },
+  {
+    "field": "pensions",
+    "stage": 0.25,
+    "products": [
+      "books",
+      "course",
+      "affiliate (brokerage/iDeCo accounts)"
+    ],
+    "evidence": [
+      {
+        "url": "https://www.kadokawa.co.jp/topics/11405",
+        "what": "BANK ACADEMY (700K+ subs, covers NISA/iDeCo) book hit Amazon category #1 pre-release, first print increased (book is NISA, not pension-specific)",
+        "country": "JP",
+        "date": "2024-03-01"
+      }
+    ],
+    "audience_evidence": "JP Halmek 2025: 50+ women YouTube top genres = cooking, concerts, health/medical (#3); money topics (pension, investing, inheritance) included in list (https://www.halmek-holdings.co.jp/news/insights/2025/v0ou9er_sy). No pension-channel demographic data found.",
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "No restriction found for pension/retirement info."
+    },
+    "note": "Pension-specific product sales page not found; stage held at 0.25 (adjacent product type). KR/US pension channels not checked."
+  },
+  {
+    "field": "insurance",
+    "stage": 0.25,
+    "products": [
+      "insurance sales course for agents",
+      "agent recruiting",
+      "lead generation",
+      "community (Skool/KakaoTalk)"
+    ],
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/channel/UCHL1J1hwNDcju8J7yFfhRlg",
+        "what": "천만설계사 channel links paid insurance-sales course (class.salesenterprise.co.kr), recruiting inquiry, Kakao community",
+        "country": "KR",
+        "date": "2026-11"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=evG0Lj0yMI8",
+        "what": "Peter Roberts (insurance agent YouTuber) links Skool resources; agency claims $20M premium/20,000 policies (agency sales, not channel product)",
+        "country": "US",
+        "date": "2022-10-31"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=_4MDjnIyQWw",
+        "what": "David Duford channel recruits agents for DIG Agency (recruiting funnel)",
+        "country": "US",
+        "date": "2026-11-23"
+      }
+    ],
+    "audience_evidence": null,
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "No restriction found."
+    },
+    "note": "Products linked from channels confirmed; course sales counts/revenue not found. Consumer-facing insurance channel product sales not checked. JP not checked."
+  },
+  {
+    "field": "health",
+    "stage": 0.5,
+    "products": [
+      "own supplement brand",
+      "group-buy (공동구매) commerce",
+      "apps",
+      "affiliate"
+    ],
+    "evidence": [
+      {
+        "url": "https://www.hankookilbo.com/news/article/A2026110909180002452",
+        "what": "리틀약사 (1.2M subs) pharmacist runs 엘앤바이오랩 with ~30 supplement products",
+        "country": "KR",
+        "date": "2026-11-09"
+      },
+      {
+        "url": "https://www.mk.co.kr/news/it/12094769",
+        "what": "파마브로스 (pharmacist YouTuber-led) 2025 revenue 328억원, group-buy GMV 650억원",
+        "country": "KR",
+        "date": "2026-07-09"
+      },
+      {
+        "url": "https://www.newsprime.co.kr/news/article?no=721143",
+        "what": "권영찬TV (285K subs) group-buy cumulative sales 8억원 in 18 months, health supplements, 40-80s target",
+        "country": "KR",
+        "date": "2026-01-21"
+      },
+      {
+        "url": "https://www.mt.co.kr/amp/stock/2025/08/23/2025082215481366124",
+        "what": "에스더포뮬러 (doctor-broadcaster) 2023 revenue 3,200억+, operating profit 492억 -> 60억 (TV-led, not YouTube-only)",
+        "country": "KR",
+        "date": "2025-08-22"
+      }
+    ],
+    "audience_evidence": "권영찬TV states 4080 target (newsprime). JP Halmek 2025: 50+ women YouTube top genres = cooking, concerts, health/medical (#3); money topics (pension, investing, inheritance) included in list (https://www.halmek-holdings.co.jp/news/insights/2025/v0ou9er_sy). JP Evely x Dentsu 2026 (kamui tracker): 1,835 channels with 5万+ subs have 70%+ viewers aged 45+; 45+ prefer health/fitness, finance/investing, cooking, education, news; 45+ men skew to cars/bikes, DIY, news commentary, Showa retro/history; 45+ women to beauty, lifestyle, health",
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "Generally ad-friendly; unproven cures/medical misinformation get no ads per guidelines."
+    },
+    "note": "Strong KR revenue evidence; conversion/repeat-purchase rates not found, so held at 0.5. US/JP not checked."
+  },
+  {
+    "field": "life tips",
+    "stage": null,
+    "products": [],
+    "evidence": [],
+    "audience_evidence": null,
+    "ad_suitability": {
+      "level": null,
+      "url": null,
+      "note": "not checked"
+    },
+    "note": "Not investigated (time limit)."
+  },
+  {
+    "field": "heartwarming drama",
+    "stage": 0.25,
+    "products": [
+      "pay-per-episode short drama",
+      "brand tie-ups"
+    ],
+    "evidence": [
+      {
+        "url": "https://studio15.co.jp/column/20250813",
+        "what": "China paid short-drama market ~1兆円 (2024); ~half ads, rest payments/tie-ups (app-based, not YouTube)",
+        "country": "CN/JP",
+        "date": "2025-08-13"
+      }
+    ],
+    "audience_evidence": "studio15: short dramas popular with regional middle-aged/older viewers in China (no YouTube data).",
+    "ad_suitability": {
+      "level": null,
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "Not checked per channel."
+    },
+    "note": "Only non-YouTube market evidence; no YouTube heartwarming-drama channel product sales found. Weak 0.25."
+  },
+  {
+    "field": "AI investing",
+    "stage": 0.5,
+    "products": [
+      "paid AI terminal/software",
+      "membership",
+      "courses"
+    ],
+    "evidence": [
+      {
+        "url": "http://meetkevin.com/",
+        "what": "Meet Kevin sales page: Reinvest One AI terminal + Alpha membership, lifetime $3,399",
+        "country": "US",
+        "date": "2026-11"
+      }
+    ],
+    "audience_evidence": null,
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "No restriction found. KR: paid stock-pick memberships require 유사투자자문업 신고 (legal, not ad, risk)."
+    },
+    "note": "Sales page confirmed; no sales counts. KR/JP AI-investing products not checked."
+  },
+  {
+    "field": "stocks",
+    "stage": 0.5,
+    "products": [
+      "paid VIP membership",
+      "stock screener program",
+      "courses",
+      "channel membership"
+    ],
+    "evidence": [
+      {
+        "url": "https://www.joongang.co.kr/article/25458810",
+        "what": "KR stock YouTuber (~600K subs) sells VIP 월12만원, screener 165만원, premium 연1,300만원; 금감원 flagged 4 of 10 finfluencers for illegal signs",
+        "country": "KR",
+        "date": "2026-09-03"
+      },
+      {
+        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01525206645415464",
+        "what": "금감원: unregistered channels charged monthly fees 2,990~60만원 by tier",
+        "country": "KR",
+        "date": "2026-04-12"
+      },
+      {
+        "url": "https://investor-js.blogspot.com/2022/12/1.html",
+        "what": "송종식 1-year review of 월1만원 YouTube membership",
+        "country": "KR",
+        "date": "2022-12-01"
+      },
+      {
+        "url": "https://www.kca.go.kr/smartconsumer/board/download.do?bid=00000146&did=1003990576&fno=10049618&menukey=7301",
+        "what": "KCA survey of 13 finfluencer channels selling investment info",
+        "country": "KR",
+        "date": "2026"
+      }
+    ],
+    "audience_evidence": "JP Evely x Dentsu 2026 (kamui tracker): 1,835 channels with 5万+ subs have 70%+ viewers aged 45+; 45+ prefer health/fitness, finance/investing, cooking, education, news; 45+ men skew to cars/bikes, DIY, news commentary, Showa retro/history; 45+ women to beauty, lifestyle, health (https://prtimes.jp/main/html/rd/p/000000237.000021986.html)",
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "Ad-friendly; KR legal risk: paid signals need 유사투자자문업 신고 (newspim 2021-06-25)."
+    },
+    "note": "Paid products confirmed via press/regulator reports; many involve illegal or refund disputes (hani 2025-10-23). No conversion data."
+  },
+  {
+    "field": "ETFs",
+    "stage": 0.5,
+    "products": [
+      "books",
+      "courses",
+      "affiliate (brokerage)"
+    ],
+    "evidence": [
+      {
+        "url": "https://www.kadokawa.co.jp/topics/11405",
+        "what": "BANK ACADEMY (index/NISA YouTuber, 700K+) book Amazon category #1 pre-release, first print increased",
+        "country": "JP",
+        "date": "2024-03-01"
+      }
+    ],
+    "audience_evidence": "JP Evely x Dentsu 2026 (kamui tracker): 1,835 channels with 5万+ subs have 70%+ viewers aged 45+; 45+ prefer health/fitness, finance/investing, cooking, education, news; 45+ men skew to cars/bikes, DIY, news commentary, Showa retro/history; 45+ women to beauty, lifestyle, health",
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "No restriction found."
+    },
+    "note": "Sales evidence = ranking + reprint (no unit count). KR/US ETF-specific products not checked."
+  },
+  {
+    "field": "crypto",
+    "stage": 0.5,
+    "products": [
+      "Patreon membership",
+      "affiliate (exchanges)",
+      "sponsorship"
+    ],
+    "evidence": [
+      {
+        "url": "https://www.tubefilter.com/2022/05/27/brian-jung-youtube-earnings-millions-crypto-nfts",
+        "what": "Brian Jung made $3.7M in 2021 from affiliate, Patreon, ads, sponsorships",
+        "country": "US",
+        "date": "2022-05-27"
+      },
+      {
+        "url": "https://www.patreon.com/coinskid",
+        "what": "CoinsKid Patreon 2,170 members",
+        "country": "US",
+        "date": "2026-11"
+      },
+      {
+        "url": "https://www.patreon.com/cryptolove/about?l=en-GB",
+        "what": "Crypto Love Patreon 88 members, $35.49/month",
+        "country": "US",
+        "date": "2026-11"
+      }
+    ],
+    "audience_evidence": null,
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "Content ad-eligible; crypto ads themselves are restricted by Google ads policy (not checked here)."
+    },
+    "note": "KR paid 리딩방 overlap with stocks; not separately checked."
+  },
+  {
+    "field": "AI startups",
+    "stage": null,
+    "products": [],
+    "evidence": [],
+    "audience_evidence": null,
+    "ad_suitability": {
+      "level": null,
+      "url": null,
+      "note": "not checked"
+    },
+    "note": "Not investigated (time limit)."
+  },
+  {
+    "field": "marketing",
+    "stage": 0.5,
+    "products": [
+      "online courses (YouTube growth)",
+      "cohort programs",
+      "affiliate"
+    ],
+    "evidence": [
+      {
+        "url": "https://small-start.com/en/cases/global-ali-abdaal-youtube",
+        "what": "Ali Abdaal self-disclosed 2023 business revenue $5.5M+, $3.5M from courses (Part-Time YouTuber Academy)",
+        "country": "UK/US",
+        "date": "2026-10-20"
+      },
+      {
+        "url": "https://www.businessinsider.com/how-youtube-creator-made-course-then-marketed-and-sold-it-2021-4",
+        "what": "Erika Kullberg YouTube-growth course $500, 100+ enrolled, $36K verified",
+        "country": "US",
+        "date": "2021-04-06"
+      }
+    ],
+    "audience_evidence": null,
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "No restriction."
+    },
+    "note": "Revenue disclosed but conversion/repeat data not public. KR/JP not checked."
+  },
+  {
+    "field": "automation",
+    "stage": 0.75,
+    "products": [
+      "paid Skool community (monthly)",
+      "courses",
+      "agency services"
+    ],
+    "evidence": [
+      {
+        "url": "https://www.skoolfiles.com/blog/maker-school-nick-saraev-skool",
+        "what": "Nick Saraev (AI automation YouTuber) Maker School $184/mo, ~2,094 members, tracked MRR $217,720/mo",
+        "country": "US",
+        "date": "2026-07-28"
+      },
+      {
+        "url": "https://stealwhatworks.com/blogs/news/skool-communities-making-real-money-now",
+        "what": "Later snapshot: Maker School ~$284K MRR, ~2,500 members (recurring billing over time)",
+        "country": "US",
+        "date": "2026-09-17"
+      },
+      {
+        "url": "https://www.skoolfiles.com/blog/ai-automation-society-plus-nate-herk-skool",
+        "what": "Nate Herk AI Automation Society Plus $241,673/month",
+        "country": "US",
+        "date": "2026-07-30"
+      },
+      {
+        "url": "https://www.communityteardowns.com/communities/ai-automation-society-plus",
+        "what": "AI Automation Society Plus: 3,968 members at $99/mo",
+        "country": "US",
+        "date": "2026"
+      }
+    ],
+    "audience_evidence": null,
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "No restriction."
+    },
+    "note": "0.75 because recurring monthly revenue (MRR) tracked publicly across multiple dates = repeat-sales data. Costs not disclosed. MRR figures are third-party trackers reading Skool leaderboard. KR/JP not checked."
+  },
+  {
+    "field": "education",
+    "stage": 0.5,
+    "products": [
+      "online courses",
+      "books",
+      "Patreon",
+      "shop"
+    ],
+    "evidence": [
+      {
+        "url": "https://small-start.com/en/cases/global-ali-abdaal-youtube",
+        "what": "Ali Abdaal $3.5M courses of $5.5M (self-disclosed on X, Dec 2023)",
+        "country": "UK",
+        "date": "2026-10-20"
+      },
+      {
+        "url": "https://datafield.dev/creator-economy/part-05/chapter-25/case-study-02.html",
+        "what": "Part-Time YouTuber Academy priced $995-$1,995, thousands enrolled (secondary)",
+        "country": "UK",
+        "date": "2026-01-01"
+      },
+      {
+        "url": "https://v.daum.net/v/bzEoWuiHyi",
+        "what": "신사임당/주언규 PD sells Class101 online classes (KR)",
+        "country": "KR",
+        "date": "2022-11-30"
+      }
+    ],
+    "audience_evidence": "JP Evely x Dentsu 2026 (kamui tracker): 1,835 channels with 5万+ subs have 70%+ viewers aged 45+; 45+ prefer health/fitness, finance/investing, cooking, education, news; 45+ men skew to cars/bikes, DIY, news commentary, Showa retro/history; 45+ women to beauty, lifestyle, health",
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "No restriction."
+    },
+    "note": "No conversion/repeat data public."
+  },
+  {
+    "field": "science",
+    "stage": 0.5,
+    "products": [
+      "merch/science products shop",
+      "Patreon",
+      "sponsorships",
+      "institutional grants"
+    ],
+    "evidence": [
+      {
+        "url": "https://kurzgesagt-youtube-channel.fandom.com/wiki/How_We_Make_Money_on_YouTube_with_20M_Subs_-_Transcript",
+        "what": "Kurzgesagt self-disclosed 2015-2022 revenue mix: shop 40%, ads 13%, Patreon 9%, commercial sponsors 12%, institutional ~10%; annual calendar since 2016",
+        "country": "DE",
+        "date": "2023-03"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kurzgesagt",
+        "what": "Jan 2023 statement: 65% of 2020-2022 income from viewers (shop, Patreon, AdSense)",
+        "country": "DE",
+        "date": "2023-01"
+      }
+    ],
+    "audience_evidence": "KR KISDI 2021: news/current-affairs and non-news documentary/educational viewing share rises with age (news 60s 62.4% vs 20s 29.3%); men watch news/current affairs more than women (https://www.kisdi.re.kr/report/fileView.do?arrMasterId=4334696&id=611856&key=m2102058837181)",
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "No restriction."
+    },
+    "note": "Revenue shares (not absolute) disclosed; 60+ staff payroll mentioned but costs not itemised. KR/JP not checked."
+  },
+  {
+    "field": "architecture",
+    "stage": 0.5,
+    "products": [
+      "online course",
+      "CAD/Revit templates",
+      "startup toolkit",
+      "affiliate"
+    ],
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/@30by40",
+        "what": "30X40 Design Workshop (1.19M) links paid online course, AutoCAD/Revit templates, Architect+Entrepreneur toolkit",
+        "country": "US",
+        "date": "2026-11"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6aUzJUHg5HA",
+        "what": "New course for design pros to find clients",
+        "country": "US",
+        "date": "2024-02-21"
+      }
+    ],
+    "audience_evidence": null,
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "No restriction."
+    },
+    "note": "Sales pages confirmed; no sales counts. KR/JP not checked."
+  },
+  {
+    "field": "war",
+    "stage": 0.5,
+    "products": [
+      "Patreon membership",
+      "channel membership",
+      "books (affiliate)"
+    ],
+    "evidence": [
+      {
+        "url": "https://www.patreon.com/TheOperationsRoom/about",
+        "what": "The Operations Room (animated military ops) Patreon 7,206 members",
+        "country": "UK",
+        "date": "2026-11"
+      },
+      {
+        "url": "https://www.patreon.com/mhv/about",
+        "what": "Military History Visualized Patreon 893 members, $983.1/month",
+        "country": "AT",
+        "date": "2026-11"
+      }
+    ],
+    "audience_evidence": "KR KISDI 2021: news/current-affairs and non-news documentary/educational viewing share rises with age (news 60s 62.4% vs 20s 29.3%); men watch news/current affairs more than women (https://www.kisdi.re.kr/report/fileView.do?arrMasterId=4334696&id=611856&key=m2102058837181). JP Evely x Dentsu 2026 (kamui tracker): 1,835 channels with 5万+ subs have 70%+ viewers aged 45+; 45+ prefer health/fitness, finance/investing, cooking, education, news; 45+ men skew to cars/bikes, DIY, news commentary, Showa retro/history; 45+ women to beauty, lifestyle, health. No war-channel-specific 40-60s male data found.",
+    "ad_suitability": {
+      "level": "limited",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "Violence/sensitive events can get limited ads; educational/documentary context is eligible (Aug 2026 update clarified death depiction in educational/documentary/news per famtimes 2026-10-06)."
+    },
+    "note": "Single-snapshot Patreon data; no retention data."
+  },
+  {
+    "field": "fighter jets",
+    "stage": 0.25,
+    "products": [
+      "affiliate/partner discount codes (books, model kits)",
+      "Patreon"
+    ],
+    "evidence": [
+      {
+        "url": "https://videos.feedspot.com/military_book_youtube_channels",
+        "what": "Military Aviation History (467K) official partner of USNI Press, Mortons, AK Interactive with discount codes",
+        "country": "UK",
+        "date": "2024-02-21"
+      }
+    ],
+    "audience_evidence": "JP LINE Research 2022: pets/animals rank #2 among 50-60s; men over-index on games, sports, vehicles; women on cooking, idols, cosmetics (https://lineresearch-platform.blog.jp/archives/39951598.html): vehicles top for 50s men (aviation not separated).",
+    "ad_suitability": {
+      "level": "limited",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "Combat footage may be limited; aircraft explainers generally eligible."
+    },
+    "note": "Own-product sales not confirmed."
+  },
+  {
+    "field": "submarines",
+    "stage": null,
+    "products": [],
+    "evidence": [],
+    "audience_evidence": null,
+    "ad_suitability": {
+      "level": "limited",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "Same violence/sensitive-event rules as war; not channel-checked."
+    },
+    "note": "Not investigated for products."
+  },
+  {
+    "field": "industrial disasters",
+    "stage": 0.5,
+    "products": [
+      "Patreon (incl. $3 pay-per-post)",
+      "Ko-fi",
+      "channel membership",
+      "Spring merch store"
+    ],
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=5fXDLUo5H9k",
+        "what": "Plainly Difficult (1.1M) video shelf shows Spring store (mug $8.71); description credits Patreon, Ko-fi, members",
+        "country": "UK",
+        "date": "2026-09-12"
+      },
+      {
+        "url": "https://www.patreon.com/cw/Plainlydifficult",
+        "what": "Patreon sells individual posts for $3",
+        "country": "UK",
+        "date": "2026-11"
+      }
+    ],
+    "audience_evidence": null,
+    "ad_suitability": {
+      "level": "limited",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "Tragedy/death/shocking content -> limited unless educational and non-graphic."
+    },
+    "note": "No sales counts."
+  },
+  {
+    "field": "history",
+    "stage": 0.5,
+    "products": [
+      "Patreon",
+      "books (affiliate)",
+      "Nebula"
+    ],
+    "evidence": [
+      {
+        "url": "https://www.patreon.com/mhv/about",
+        "what": "Military History Visualized $983.1/month from 893 patrons",
+        "country": "AT",
+        "date": "2026-11"
+      },
+      {
+        "url": "https://www.businessinsider.com/creator-streamer-nebula-legal-eagle-wendover-productions-online-classes-2022-5",
+        "what": "Nebula (edu/history creators) ~500K subs mainly bundled via CuriosityStream",
+        "country": "US",
+        "date": "2022-05-03"
+      }
+    ],
+    "audience_evidence": "JP Evely x Dentsu 2026 (kamui tracker): 1,835 channels with 5万+ subs have 70%+ viewers aged 45+; 45+ prefer health/fitness, finance/investing, cooking, education, news; 45+ men skew to cars/bikes, DIY, news commentary, Showa retro/history; 45+ women to beauty, lifestyle, health (https://prtimes.jp/main/html/rd/p/000000237.000021986.html); KR KISDI 2021: news/current-affairs and non-news documentary/educational viewing share rises with age (news 60s 62.4% vs 20s 29.3%); men watch news/current affairs more than women",
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "Generally eligible; war/atrocity segments may be limited."
+    },
+    "note": "Kings and Generals revenue only third-party ad estimates. KR history YouTuber book sales not confirmed."
+  },
+  {
+    "field": "sexual history",
+    "stage": null,
+    "products": [],
+    "evidence": [
+      {
+        "url": "https://melmagazine.com/en-us/story/youtube-is-still-silencing-lgbtq-sex-ed",
+        "what": "Sex-ed creator: ~70% of library restricted, lost 80% revenue after 2017 demonetization",
+        "country": "US",
+        "date": "2019-05-20"
+      }
+    ],
+    "audience_evidence": null,
+    "ad_suitability": {
+      "level": "risky",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "Non-graphic sex education eligible; sexualized titles/thumbnails limited; nudity/sexual acts no ads; age-restricted videos get no ads."
+    },
+    "note": "Product sales not found in search; ad risk only."
+  },
+  {
+    "field": "sex culture",
+    "stage": null,
+    "products": [],
+    "evidence": [
+      {
+        "url": "https://melmagazine.com/en-us/story/youtube-is-still-silencing-lgbtq-sex-ed",
+        "what": "Demonetization of sex-related education content",
+        "country": "US",
+        "date": "2019-05-20"
+      }
+    ],
+    "audience_evidence": null,
+    "ad_suitability": {
+      "level": "risky",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "Same as sexual history; explicit talk about sex tips/fetishes flagged."
+    },
+    "note": "Product sales not investigated in depth."
+  },
+  {
+    "field": "historical folk tales",
+    "stage": null,
+    "products": [],
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/channel/UC68U4c1GdF1dS4oQd5iYDWg",
+        "what": "야담마을 channel exists (no product link seen in snippet)",
+        "country": "KR",
+        "date": "2026-11"
+      }
+    ],
+    "audience_evidence": null,
+    "ad_suitability": {
+      "level": null,
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "Not checked."
+    },
+    "note": "No product evidence found; not enough to assign 0."
+  },
+  {
+    "field": "animals",
+    "stage": 0.5,
+    "products": [
+      "affiliate (Amazon, Chewy, Tryfi)",
+      "merch (Spring)",
+      "channel membership"
+    ],
+    "evidence": [
+      {
+        "url": "https://www.hankookilbo.com/news/article/A2026021912050005605",
+        "what": "KR dog-adoption Shorts channel: view revenue small, has membership revenue",
+        "country": "KR",
+        "date": "2026-02-20"
+      },
+      {
+        "url": "https://partnerkin.com/en/blog/case_study/how-dog-earns-his-owner-from",
+        "what": "Husky Shorts channel: Tryfi affiliate, Amazon storefront (20 products), Spring merch",
+        "country": "US",
+        "date": "2023-03-17"
+      },
+      {
+        "url": "https://petinfluencermarketing.com/pet-affiliate-programs",
+        "what": "Amazon affiliate links in 8,947 videos across 193 pet channels",
+        "country": "US",
+        "date": "2026-11-09"
+      }
+    ],
+    "audience_evidence": "JP LINE Research 2022: pets/animals rank #2 among 50-60s; men over-index on games, sports, vehicles; women on cooking, idols, cosmetics (https://lineresearch-platform.blog.jp/archives/39951598.html); JP Dentsu-ho 2026: among 45+ viewers, engagement highest for spirituality/occult 6.4%, pets/animals 4.5%, social/news 3.9% (https://dentsu-ho.com/articles/9815)",
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "No restriction."
+    },
+    "note": "Membership sale confirmed (no amount). Merch sales counts unknown."
+  },
+  {
+    "field": "kids English",
+    "stage": 0.5,
+    "products": [
+      "licensing",
+      "merchandise (sound books, toys)",
+      "apps",
+      "streaming licenses"
+    ],
+    "evidence": [
+      {
+        "url": "https://w4.kirs.or.kr/download/research/%E2%98%85261028_%EB%8D%94%ED%95%91%ED%81%AC%ED%90%81%EC%BB%B4%ED%8D%BC%EB%8B%88_Final.pdf",
+        "what": "더핑크퐁컴퍼니 report: 2026E revenue 930억, OP 120억; license 11.3%, MD 17.7% of revenue; note kids have low purchasing power",
+        "country": "KR",
+        "date": "2026-10-27"
+      },
+      {
+        "url": "https://thehustle.co/cocomelon-youtube-content",
+        "what": "Cocomelon expanding to merch/toys",
+        "country": "US",
+        "date": "2024-10-01"
+      },
+      {
+        "url": "https://thelicensingletter.com/viral-youtube-hit-super-simple-songs-at-licensing-expo/",
+        "what": "Super Simple Songs licensing push",
+        "country": "CA",
+        "date": "2024-05-08"
+      }
+    ],
+    "audience_evidence": "Kids/parents; KISDI: 유아/키즈 viewing highest among 30s (11.9%) and 40s (12.2%) (parents) - https://www.kisdi.re.kr/report/fileView.do?arrMasterId=4334696&id=611856&key=m2102058837181",
+    "ad_suitability": {
+      "level": "limited",
+      "url": "https://support.google.com/youtube/answer/9632097",
+      "note": "Made for kids: contextual ads only, no personalized ads; memberships, merch, comments, Super Chat off (also https://support.google.com/youtube/answer/9713557)."
+    },
+    "note": "Listed-company revenue and operating profit public (exceeds 0.5 data) but conversion/repeat data not found; Pinkfong is not English-learning-only."
+  },
+  {
+    "field": "travel",
+    "stage": 1,
+    "products": [
+      "online courses",
+      "Patreon",
+      "affiliate",
+      "sponsorship",
+      "city guides",
+      "Lightroom presets"
+    ],
+    "evidence": [
+      {
+        "url": "https://karaandnate.com/income-expense-report-july-september-2019/",
+        "what": "Kara and Nate Q3 2019: income $149,088 (ads $50,708, Patreon $10,749, courses $8,889, affiliate $28,643, sponsorship $50,100), expenses $26,897, profit $123,531",
+        "country": "US",
+        "date": "2019-11-07"
+      },
+      {
+        "url": "https://karaandnate.com/income-expense-report-july-september-2017",
+        "what": "Q3 2017: ~7 course sales/month after launch at $147 (repeat sales), itemised expenses",
+        "country": "US",
+        "date": "2017-11-17"
+      },
+      {
+        "url": "https://karaandnate.com/income-expense-report-january-march-2019",
+        "what": "Course sales recur each quarter ($9,758 Q1 2019; Black Friday $15K in 3 days)",
+        "country": "US",
+        "date": "2019-07-03"
+      },
+      {
+        "url": "https://ebizfacts.com/jessica-dante-london-travel-guides-15k-sold-youtube",
+        "what": "Jessica Dante (364K) 15,000 London guides sold since 2023",
+        "country": "UK",
+        "date": "2026-05-03"
+      }
+    ],
+    "audience_evidence": null,
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "No restriction."
+    },
+    "note": "1.0: revenue, costs and repeat course/Patreon sales all self-published (2017-2019, US vlog couple, long-form not Shorts). KR/JP not checked."
+  },
+  {
+    "field": "beauty",
+    "stage": 0.5,
+    "products": [
+      "own cosmetics brand",
+      "co-developed products",
+      "group-buy/live commerce"
+    ],
+    "evidence": [
+      {
+        "url": "https://imweb.me/blog?idx=410",
+        "what": "양띵 (1.7M) beauty brand 유아른 annual revenue 30억원 in 4 years",
+        "country": "KR",
+        "date": "2026-09-10"
+      },
+      {
+        "url": "https://carry0n.co.jp/20261008_01",
+        "what": "李家everyday サラ campaign: ~20,000 units, ~7,000万円 sales, +150% vs prior Mega-wari",
+        "country": "JP",
+        "date": "2026-10-07"
+      },
+      {
+        "url": "https://www.ekn.kr/web/view.php?key=20250408020314953",
+        "what": "KR brands co-develop products with beauty YouTubers, pre-sold via channels",
+        "country": "KR",
+        "date": "2025-04-08"
+      }
+    ],
+    "audience_evidence": "JP Evely x Dentsu 2026 (kamui tracker): 1,835 channels with 5万+ subs have 70%+ viewers aged 45+; 45+ prefer health/fitness, finance/investing, cooking, education, news; 45+ men skew to cars/bikes, DIY, news commentary, Showa retro/history; 45+ women to beauty, lifestyle, health (45+ women -> beauty/fashion); JP LINE Research 2022: pets/animals rank #2 among 50-60s; men over-index on games, sports, vehicles; women on cooking, idols, cosmetics",
+    "ad_suitability": {
+      "level": "good",
+      "url": "https://support.google.com/youtube/answer/6162278",
+      "note": "Ad-friendly; beauty ads barred on made-for-kids content."
+    },
+    "note": "+150% vs previous sale is a campaign comparison, not repeat-customer data; held at 0.5."
+  }
+]
