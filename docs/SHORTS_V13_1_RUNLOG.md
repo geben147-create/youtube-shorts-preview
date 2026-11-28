@@ -54,7 +54,4 @@
 - 1A: 26 channels (22 success, 4 fail-check), 9 languages. 2A: 150 per-video (5M+, 85 within 365 days) + 25 monthly channels. 2B: 46 channels created ≤365 days (28 within 90 days), ≤50k subs; 13 channels with 2+ of recent 4 at 100k+. 2C: 8 formats × 8 channels recent 4 → K/n 10/64 (only one new channel succeeded: 스낵단편).
 - Data limits: 103 rows flagged 이상치 확인 필요; comments mostly null; 67 1A rows lack duration (bot check fallback); AI evidence 29 rows.
 - Next (routine jNqJl1XQYsmDsojB, every 1 min, lock-protected): rotate 1A→2A→2B→2C, ~30–40 new per run, append to collected-v8.json. Last category done by parent: 2C → next 1A.
-
-## 2026-11-29 00:12 KST routine run
-- Category: 1A (repeat high earners) · new 40 videos / 4 channels · V8 total 1053 (PR #35, base 6bcacbb, main now aa8cbc5)
-- Next: 2A
+- 2026-11-29 00:19 KST 2A routine run: +44 new per-video Shorts (44 channels, 5M+ views), V8 total 1097; commit 1207147 (PR #37); next 2B
