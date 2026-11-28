@@ -46,3 +46,11 @@
 - New unique videos/channels: 0; new revenue estimates: none; W coverage unchanged
 - Base SHA fd15ea8e85e3d18d864b68abbc8eada6513a1e80
 - Next: re-observe same ids to compute VPH/D1
+
+
+## 2026-11-29 00:00 KST parent session — V8 +1,013 (PR #33, main 06408f0)
+- collected-v8.json: 1,013 unique Shorts, 292 channels, 0 overlap with existing 3,797 video IDs / 1,562 channel IDs. Total on page 4,833.
+- By category (incl. shared): 1A 260 · 2A 250 · 2B 271 · 2C 256. 24 videos tagged in two categories.
+- 1A: 26 channels (22 success, 4 fail-check), 9 languages. 2A: 150 per-video (5M+, 85 within 365 days) + 25 monthly channels. 2B: 46 channels created ≤365 days (28 within 90 days), ≤50k subs; 13 channels with 2+ of recent 4 at 100k+. 2C: 8 formats × 8 channels recent 4 → K/n 10/64 (only one new channel succeeded: 스낵단편).
+- Data limits: 103 rows flagged 이상치 확인 필요; comments mostly null; 67 1A rows lack duration (bot check fallback); AI evidence 29 rows.
+- Next (routine jNqJl1XQYsmDsojB, every 1 min, lock-protected): rotate 1A→2A→2B→2C, ~30–40 new per run, append to collected-v8.json. Last category done by parent: 2C → next 1A.
