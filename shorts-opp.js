@@ -29,7 +29,9 @@ function market(x){const t=(x.t||'')+' '+(x.ch||'');if(/[\uac00-\ud7a3]/.test(t)
 function lang(x){const t=(x.t||'');return /[\uac00-\ud7a3]/.test(t)?'KR':/[\u3040-\u30ff]/.test(t)?'JP':/[a-z]/i.test(t)?'EN':'기타';}
 /* ---------- channel type (keyword + metadata, never final) ---------- */
 const CT=['일반 독립 크리에이터','기업 공식 광고','정부·기관 홍보','방송사','음악·연예 공식','전문 제작 스튜디오','개인 AI 제작 채널','미분류'];
-function chanType(x){const k=x.chId||x.ch;const o=CTYPE_OVR[k]||CTYPE_OVR[x.ch];if(o)return{type:o.type,basis:['직접 확인: '+(o.basis||'')],sure:true};const n=x.ch||'',t=x.t||'',b=[];
+const CTM=new Map();
+function chanType(x){const mk=x.id;if(CTM.has(mk))return CTM.get(mk);const res=chanType0(x);CTM.set(mk,res);return res;}
+function chanType0(x){const k=x.chId||x.ch;const o=CTYPE_OVR[k]||CTYPE_OVR[x.ch];if(o)return{type:o.type,basis:['직접 확인: '+(o.basis||'')],sure:true};const n=x.ch||'',t=x.t||'',b=[];
  const corpN=/公式|official|証券|銀行|保険|株式会社|生命|\bInc\b|\bCorp\b|\bLtd\b|㈜|주식회사|증권|은행|카드|보험|GMO|\bBank\b/i,corpT=/\bCM\b|ＣＭ|TVCF|광고|#ad\b|sponsored|プロモーション|提供|キャンペーン/i;
  const gov=/정부|청와대|부처|시청|구청|군청|공단|공사$|국방부|대한민국|Ministry|government|\bgov\b|省|庁|県庁|市役所|警察|自衛隊|육군|해군|공군|Army|Navy|Air Force/i;
  const bc=/\bKBS\b|\bMBC\b|\bSBS\b|JTBC|tvN|\bEBS\b|YTN|채널A|MBN|TV조선|연합뉴스|NHK|日テレ|フジテレビ|TBS|テレ朝|テレビ東京|ABEMA|\bCNN\b|\bBBC\b|\bNBC\b|\bCBS\b|\bFOX\b|News|뉴스|ニュース/i;
@@ -101,6 +103,6 @@ function calc(x,f,g,ctx){const today=ctx.today,meta=ctx.meta?.(x)||{},rows=ctx.r
 async function j(u){try{const r=await fetch(u,{cache:'no-store'});return r.ok?await r.json():null;}catch{return null;}}
 async function load(){const [a,p,e,c,s,k]=await Promise.all([j('air-country-rpm.json'),j('product-evidence.json'),j('ease-audit.json'),j('channel-type.json'),j('compare-sites.json'),j('earnings-cases.json')]);
  if(a){if(a.air_country?.rows)for(const r of a.air_country.rows)if(fin(r.usd_rpm))DB.air[r.iso]=r.usd_rpm;DB.airMeta={...DB.airMeta,...(a.air_country||{}),rows:undefined};DB.extra=a.extra_country||[];for(const r of a.extra_country||[])if(fin(r.usd_rpm)&&r.format==='shorts'&&/measured/i.test(r.metric||'')&&!/model/i.test(r.metric||''))DB.air[r.iso]=r.usd_rpm;for(const r of a.ppp?.rows||[])if(fin(r.value))DB.ppp[r.iso]=r.value;DB.pppMeta=a.ppp||null;DB.niche=a.air_niche?.rows||[];DB.nicheMeta=a.air_niche||null;}
- if(Array.isArray(p))PROD=p;if(Array.isArray(e))for(const r of e){if(!EASE.has(r.id))EASE.set(r.id,r);for(const ck of [r.chId,r.channel])if(ck&&!EASECH.has(ck))EASECH.set(ck,r);if(r.kind==='ad'&&r.channel&&!CTYPE_OVR[r.channel])CTYPE_OVR[r.channel]={type:'기업 공식 광고',basis:'영상 관찰: 광고 표기('+r.id+')'};}if(c&&typeof c==='object')CTYPE_OVR=c.overrides||c;if(Array.isArray(s))SITES=s;if(Array.isArray(k))CASES=k;SEC=null;}
+ if(Array.isArray(p))PROD=p;if(Array.isArray(e))for(const r of e){if(!EASE.has(r.id))EASE.set(r.id,r);for(const ck of [r.chId,r.channel])if(ck&&!EASECH.has(ck))EASECH.set(ck,r);if(r.kind==='ad'&&r.channel&&!CTYPE_OVR[r.channel]&&!CTM.clear())CTYPE_OVR[r.channel]={type:'기업 공식 광고',basis:'영상 관찰: 광고 표기('+r.id+')'};}if(c&&typeof c==='object')CTYPE_OVR=c.overrides||c;CTM.clear();if(Array.isArray(s))SITES=s;if(Array.isArray(k))CASES=k;SEC=null;}
 window.ShortsOpp={W,FORMULA,calc,models,chanType,EXCLUDE,CT,sectors,market,lang,load,setOpts,opts:()=>({...opts}),db:()=>DB,airKRW,CN,M3USD,M3GEO,sites:()=>SITES,prod:()=>PROD,ease:()=>[...EASE.values()],L,clip,qt};
 })();
