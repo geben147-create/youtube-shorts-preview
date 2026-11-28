@@ -38,3 +38,11 @@
 2. Ease-audit for top-20 production fields' leading channels (3 videos each) with correct field match.
 3. New collection per priority field (35 per field first), dedupe by video/channel ID.
 4. Channel-type manual check for top-100 opportunity channels.
+
+
+## 2026-11-28 23:25 KST run
+- Item: priority 1 (timed view observation, first snapshot)
+- observations-v13.json: 18 videos, cumulative public views with KST time (PR #31); D1/D7/VPH null until second observation
+- New unique videos/channels: 0; new revenue estimates: none; W coverage unchanged
+- Base SHA fd15ea8e85e3d18d864b68abbc8eada6513a1e80
+- Next: re-observe same ids to compute VPH/D1
