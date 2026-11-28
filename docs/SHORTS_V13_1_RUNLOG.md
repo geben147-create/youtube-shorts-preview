@@ -55,3 +55,4 @@
 - Data limits: 103 rows flagged 이상치 확인 필요; comments mostly null; 67 1A rows lack duration (bot check fallback); AI evidence 29 rows.
 - Next (routine jNqJl1XQYsmDsojB, every 1 min, lock-protected): rotate 1A→2A→2B→2C, ~30–40 new per run, append to collected-v8.json. Last category done by parent: 2C → next 1A.
 - 2026-11-29 00:19 KST 2A routine run: +44 new per-video Shorts (44 channels, 5M+ views), V8 total 1097; commit 1207147 (PR #37); next 2B
+- 2026-11-29 00:26 KST 2B routine run: +46 new Shorts (7 channels, ≤365d·≤50k subs·100k+ hit + recent 4; 13 flagged 이상치), V8 total 1143; base 605d91f; next 2C
