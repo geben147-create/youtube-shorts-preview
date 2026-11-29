@@ -62,4 +62,4 @@
 - 2026-11-29 11:50 KST 2A 요리 run: Step0 보정 0행(미실행), +40 신규 Shorts(37채널, 채널당 ≤2·구독 1M 미만), V8 total 1335; 마지막 분야 cooking; commit b5b832a; next fitness
 - 2026-11-29 11:55 KST 1A 운동 run: Step0 보정 0행(미실행), +40 신규 Shorts(40채널, 채널당 1·구독 1M 미만, 이상치 표시 3행), V8 total 1375; 마지막 분야 fitness; next real estate
 - 2026-11-29 12:05 KST 1A 부동산 run: Step0 보정 0행(미실행), +40 신규 Shorts(40채널, 채널당 1, 구독자 null), V8 total 1415; 마지막 분야 real estate; next side-hustle
-- 2026-11-29 12:12 KST 1A 부업 run: Step0 보정 0행(미실행), +40 신규 Shorts(40채널, 채널당 1·검색 기반), V8 total 1455; 마지막 분야 side-hustle; commit b8ff66b; next personal finance
+- 2026-11-29 12:12 KST 1A 부업 run: Step0 보정 0행(미실행), +40 신규 Shorts(40채널, 채널당 1·검색 기반), V8 total 1481(타 회차 병합 포함); 마지막 분야 side-hustle; base 216a1f0; next personal finance
