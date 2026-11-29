@@ -103,4 +103,4 @@
 - 2026-11-29 23:00 KST | 확장 혼합(RSS 캐시 채널) | 2C | 신규 50편/14채널 | collected-v8-part-19.json(collected-v8.json 2576행 불변) | PR #186 병합 8376346 | 차단 없음 | 다음: 건강 팁
 - 2026-11-29 23:07 KST | 혼합(RSS 캐시 채널) | 2A | 신규 73편/13채널 | collected-v8-part-21.json(collected-v8.json 불변) | PR #190 병합 5ecc4b9 | 차단 없음(blocked-until 만료 후 RSS+oEmbed) | 다음: 건강 팁
 - 2026-11-29 23:13 KST | 혼합(RSS 캐시 채널) | 2A | 신규 50편/47채널 | collected-v8-part-22.json(collected-v8.json 불변) | PR #192 병합 00c35a5 | 차단 없음(RSS+shorts 페이지 조회) | 다음: 건강 팁
-- 2026-11-29 23:23 KST | 생산성(RSS 캐시 채널) | 2A | 신규 50편/28채널 | collected-v8-part-24.json(collected-v8.json 불변) | PR #195 병합 eace418 | 차단 없음(RSS+shorts 페이지 조회) | 다음: 반려동물
+- 2026-11-29 23:27 KST | 혼합(RSS 캐시 채널) | 2C | 신규 50편/21채널 | collected-v8-part-25.json(collected-v8.json 불변) | PR #197 병합 5dfad5e | 차단 없음(shorts 페이지 fetch 실패→oEmbed 113×200 확인, 길이 null) | 다음: 건강 팁
