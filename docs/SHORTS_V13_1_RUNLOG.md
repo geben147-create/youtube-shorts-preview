@@ -79,3 +79,4 @@
 - 2026-11-29 15:4x KST 2A 미술·드로잉 run: +40 신규 Shorts(40채널, 구독 1M 미만, 이상치 5행), V8 total 2003; PR #102; 병합 main SHA 263216e1f4ec883251756376878c24c56a2e4c37; 마지막 분야 art/drawing; next finance for seniors
 - 2026-11-29 15:55 KST 2A 시니어 금융 run: +26 신규 Shorts(26채널, 구독 1M 미만), V8 total 2029; PR #104; main 6a53977; 마지막 분야 senior finance; next travel hacks
 - 2026-11-29 2026. 11. 29. KST | 생산성 | 2C(폴백A, 캐시 채널 RSS) | +63행 | 누적 V8 2111 | SHA 1c3d8f7 | 차단: 없음(REPL fetch만 실패, 탭으로 우회) | 다음: 반려동물
+- 2026-11-29 19:5x KST | 생산성 | 2C(폴백A, 캐시 채널 RSS) | +38행 | 누적 V8 2149 | 병합 main SHA 24820d7 | PR #121 | 차단: 없음(REPL fetch 실패, 탭 evaluate로 우회) | 다음: 반려동물
