@@ -66,3 +66,6 @@
 - 2026-11-29 12:45 KST 2C 육아 run: Step0 보정 0행(null 없음), +38 신규 Shorts(38채널, subs/joinDate/chVideos 채움, 이상치 4건 표시), V8 total 1559; 마지막 분야 parenting; commit e8e67ee; next psychology
 - 2026-11-29 29/11 KST 2C 건강 팁 run: Step0 chVideos null 40행 보정, +40 신규 Shorts(40채널), V8 total 1559; PR #71; 병합 main SHA f7f736f; next psychology
 - 2026-11-29 KST 2A 심리 run: Step0 보정 0행, +40 신규 Shorts(채널당 ≤2, 구독 1M 미만, 이상치 3행), V8 total 1599; PR #73; main d741d0a; 마지막 분야 psychology; next trivia
+- 어학 1A +40 (1481→1521, PR #68)
+- 육아 2C +38 (1521→1559, PR #69)
+- 2026-11-29 13:57 KST 2A 심리 run: Step0 보정 0행(null 없음), +40 신규 Shorts(40채널, 구독 1M 미만), V8 total 1639; PR #75; 병합 main SHA 8258d8532e97ed863b72b81f001179f51d871a8b; next trivia
