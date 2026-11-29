@@ -58,3 +58,4 @@
 - 2026-11-29 00:26 KST 2B routine run: +46 new Shorts (7 channels, ≤365d·≤50k subs·100k+ hit + recent 4; 13 flagged 이상치), V8 total 1143; base 605d91f; next 2C
 - 2026-11-29 01:22 KST 2B 건축·도시 미스터리 run (arch-new.json 없음, 직접 검색): Step0 보정 0행(미실행), +14 신규 Shorts(2채널: Built Mysteries 49.3K·Cutaway Home 7.81K, 100k+ 상위 3+최근 4), V8 total 1197; base b872f22; 분야 순환 미착수(health 대기); next health
 - 2026-11-29 09:44 KST 2A 건강 run: Step0 보정 0행(미실행), +40 신규 Shorts(35채널, 1채널당 ≤3), V8 total 1237; base 3bbbb41; 마지막 분야 health; next pets
+- 2026-11-29 10:30 KST 2B 건축·도시 미스터리 run (arch-new.json 변환, strict 11채널): Step0 보정 0행(미실행), +33 신규 Shorts(11채널, 구독 ≤4.3만·가입 ≤365일), 조회·길이는 arch-new.json 값, 좋아요 null; V8 total 1270; 분야 순환 미착수; next pets
