@@ -75,3 +75,4 @@
 - 2026-11-29 KST 2A 패션 run: +40 신규 Shorts(40채널, 구독 1M 미만), V8 total 1802; PR #87; main 3236201; 마지막 분야 fashion; next home
 - 2026-11-29 KST 2A 홈 run: +21 신규 Shorts(21채널, 구독 1M 미만), V8 total 1823; PR #89; main af67959; 마지막 분야 home; next DIY/crafts
 - 2026-11-29 KST 2A DIY·공예 run: +40 신규 Shorts(40채널, 구독 1M 미만), part 파일 collected-v8-part-05.json; PR #158; main a99821b; 블로커 없음; next 반려동물/생산성 순환
+- 2026-11-29 22:15 KST 2A RSS 캐시 채널 혼합 run: +50 신규 Shorts(7채널, 구독 1M 미만); part 파일 collected-v8-part-08.json; PR #164; main 833a037; collected-v8.json 불변(2576); 블로커 없음(영상 직접 fetch는 YouTube 탭 안에서 수행); next 반려동물/생산성 순환
