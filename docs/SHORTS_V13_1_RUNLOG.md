@@ -108,3 +108,5 @@
 - 2026-11-29 23:46 KST | 혼합(RSS 캐시 채널) | 2A | 신규 50편/11채널 | collected-v8-part-29.json(collected-v8.json 불변) | PR #205 병합 2b0b340 | 차단 없음(oEmbed 113×200 확인, 길이 null) | 다음: 건강 팁
 - 2026-11-29 23:48 KST | 혼합(RSS 캐시 채널) | 2A | 신규 50편/18채널 | collected-v8-part-30.json(collected-v8.json 불변) | PR #207 병합 bf196c0 | 차단 없음(oEmbed 113×200 확인, 길이 null) | 다음: 건강 팁
 - 2026-11-29 23:54 KST | 혼합(RSS 캐시 채널) | 2A | 신규 50편/35채널 | collected-v8-part-31.json(collected-v8.json 불변) | PR #209 병합 eebfb7d | 차단 없음(oEmbed 113×200 확인, 길이 null) | 다음: 건강 팁
+
+- 2026-11-30 00:03 KST | 채널 RSS 재수집(분야 혼합) | 2A | 신규 54편/13채널 | collected-v8-part-32.json | SHA 59edfa9 | 장애 없음 | 다음: 분야 순환 계속
