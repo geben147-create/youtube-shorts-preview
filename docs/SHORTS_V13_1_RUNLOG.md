@@ -74,3 +74,4 @@
 - 2026-11-29 KST 2A 자연 run: +31 신규 Shorts(31채널, 구독 1M 미만), V8 total 1762; PR #84; main 4a32106; 마지막 분야 nature; next fashion
 - 2026-11-29 KST 2A 패션 run: +40 신규 Shorts(40채널, 구독 1M 미만), V8 total 1802; PR #87; main 3236201; 마지막 분야 fashion; next home
 - 2026-11-29 14:5x KST 2A DIY·공예 run: +40 신규 Shorts(40채널, 구독 1M 미만, 이상치 3행), V8 total 1863; PR #91; main 2256c6e; 마지막 분야 DIY·공예; next gaming
+- 2026-11-29 15:0 KST 2A 게임 run: +20 신규 Shorts(20채널, 구독 1M 미만, 이상치 표시 포함), V8 total 1883; PR #93; 병합 커밋 153b141(데이터 d980a9e); 마지막 분야 gaming; next automotive
