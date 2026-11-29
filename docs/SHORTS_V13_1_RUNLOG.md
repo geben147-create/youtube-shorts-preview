@@ -91,3 +91,4 @@
 - 2026-11-29 21:31 KST | 혼합(캐시 채널) | 2C(채널 RSS) | 신규 65편/22채널 | part 파일 collected-v8-part-01.json(collected-v8.json 2576행 불변) | 병합 SHA 766028b | PR #151 | 차단: REPL fetch 실패, 탭 evaluate로 우회 | 다음: 건강팁/시니어 금융
 - 2026-11-29 21:45 KST 2C 혼합(캐시 채널) run: +138 신규 Shorts(19채널, 구독 1M 미만); part file collected-v8-part-02.json; PR #153; main eda02ba; blocker 없음; next 다음 순환 분야
 - 2026-11-29 21:41 KST | 혼합(캐시 채널) | 2C | 신규 50편/16채널 | collected-v8-part-03.json | 병합 5f0daa5 | 차단 없음 | 다음: 2A 분야 순환
+- 2026-11-29 21:47 KST | 생산성 | 1A | 신규 35편/32채널 | collected-v8-part-04.json | 병합 95ab4c5 | 차단 없음 | 다음: 2A 분야 순환
