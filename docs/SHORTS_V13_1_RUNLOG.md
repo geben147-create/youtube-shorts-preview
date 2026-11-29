@@ -63,3 +63,4 @@
 - 2026-11-29 11:55 KST 1A 운동 run: Step0 보정 0행(미실행), +40 신규 Shorts(40채널, 채널당 1·구독 1M 미만, 이상치 표시 3행), V8 total 1375; 마지막 분야 fitness; next real estate
 - 2026-11-29 12:05 KST 1A 부동산 run: Step0 보정 0행(미실행), +40 신규 Shorts(40채널, 채널당 1, 구독자 null), V8 total 1415; 마지막 분야 real estate; next side-hustle
 - 2026-11-29 12:30 KST 1A 부동산·부업·개인금융 run: Step0 보정 0행(미실행), +29 신규 Shorts(29채널, 병합 충돌 후 재병합), V8 total 1481; 마지막 분야 real estate; commit 1cf0814; next language learning
+- 2026-11-29 12:45 KST 2C 육아 run: Step0 보정 0행(null 없음), +38 신규 Shorts(38채널, subs/joinDate/chVideos 채움, 이상치 4건 표시), V8 total 1559; 마지막 분야 parenting; commit e8e67ee; next psychology
