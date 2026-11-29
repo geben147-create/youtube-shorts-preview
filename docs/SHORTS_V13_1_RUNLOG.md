@@ -76,3 +76,4 @@
 - 2026-11-29 14:5x KST 2A DIY·공예 run: +40 신규 Shorts(40채널, 구독 1M 미만, 이상치 3행), V8 total 1863; PR #91; main 2256c6e; 마지막 분야 DIY·공예; next gaming
 - 2026-11-29 15:4x KST 2A 자동차 run: +40 신규 Shorts(40채널, 구독 1M 미만, 이상치 7행), V8 total 1923; PR #97; main 90f1bb1; 마지막 분야 automotive; next music teaching
 - 2026-11-29 15:5x KST 2A 음악 교육 run: +40 신규 Shorts(40채널, 구독 1M 미만), V8 total 1963; PR #99; main 1ae592c; 마지막 분야 music teaching; next art/drawing
+- 2026-11-29 15:4x KST 2A 미술·드로잉 run: +40 신규 Shorts(40채널, 구독 1M 미만, 이상치 5행), V8 total 2003; PR #102; 병합 main SHA 263216e1f4ec883251756376878c24c56a2e4c37; 마지막 분야 art/drawing; next finance for seniors
