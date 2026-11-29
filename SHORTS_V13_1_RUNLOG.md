@@ -80,3 +80,4 @@
 - 2026-11-29 22:19 KST 2A RSS 캐시 채널 혼합(반려동물) run: +42 신규 Shorts(15채널, 구독 1M 미만); part 파일 collected-v8-part-11.json; PR #170; main 4ee0243; collected-v8.json 불변(2576); 블로커 없음; next 생산성 순환
 - 2026-11-29 22:40 KST 2A 생산성 RSS 캐시 채널 run: +40 신규 Shorts(26채널, 구독 1M 미만); part 파일 collected-v8-part-13.json; PR #174; main 3fae942; collected-v8.json 불변(2576); 블로커 없음; next 반려동물/생산성 순환
 - 2026-11-29 22:59 KST 2A RSS 캐시 채널 혼합 run: +45 신규 Shorts(19채널, 구독 1M 미만); part 파일 collected-v8-part-20.json; PR #188; main 5c792ac; collected-v8.json 불변(2576); 블로커 없음; next 반려동물/생산성 순환
+- 2026-11-29 23:35 KST 2C RSS 캐시 채널 혼합 run: +50 신규 Shorts(21채널, 구독 1M 미만); part 파일 collected-v8-part-27.json; PR #201; main 3bb6b6c; collected-v8.json 불변(2576); 블로커 없음; next 반려동물/생산성 순환
