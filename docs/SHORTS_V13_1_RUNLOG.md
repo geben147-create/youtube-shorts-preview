@@ -111,3 +111,4 @@
 
 - 2026-11-30 00:03 KST | 채널 RSS 재수집(분야 혼합) | 2A | 신규 54편/13채널 | collected-v8-part-32.json | SHA 59edfa9 | 장애 없음 | 다음: 분야 순환 계속
 - 2026-11-30 00:20 KST | 채널 RSS 재수집(분야 혼합) | 2A | 신규 50편/19채널 | collected-v8-part-34.json(collected-v8.json 2576행 불변) | PR #215 병합 105ba44 | 장애 없음(oEmbed 113×200 확인, 길이 null) | 다음: 분야 순환 계속
+- 2026-11-30 00:2x KST | 채널 RSS 재수집(분야 혼합) | 2A | 신규 45편/22채널 | collected-v8-part-35.json | PR #217 병합 2066d50 | 장애 없음(oEmbed 113×200 확인, 길이 null) | 다음: 분야 순환 계속
