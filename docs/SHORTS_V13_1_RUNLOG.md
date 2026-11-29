@@ -92,4 +92,4 @@
 - 2026-11-29 21:45 KST 2C 혼합(캐시 채널) run: +138 신규 Shorts(19채널, 구독 1M 미만); part file collected-v8-part-02.json; PR #153; main eda02ba; blocker 없음; next 다음 순환 분야
 - 2026-11-29 21:41 KST | 혼합(캐시 채널) | 2C | 신규 50편/16채널 | collected-v8-part-03.json | 병합 5f0daa5 | 차단 없음 | 다음: 2A 분야 순환
 - 2026-11-29 21:47 KST | 생산성 | 1A | 신규 35편/32채널 | collected-v8-part-04.json | 병합 95ab4c5 | 차단 없음 | 다음: 2A 분야 순환
-- 2026-11-29 21:58 KST | 생활·교육 혼합(캐시 채널) | 2A | 신규 51편/13채널 | collected-v8-part-06.json | 병합 d0bf591 | 차단 없음 | 다음: 2B 분야 순환
+- 2026-11-29 22:02 KST | 생활·교육·라이프 혼합(RSS 캐시 채널) | 2A | 신규 51편/20채널 | collected-v8-part-07.json | PR #162 병합 dc9b299 | 차단 없음 | 다음: 2B 분야 순환
