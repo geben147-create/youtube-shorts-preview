@@ -60,3 +60,4 @@
 - 2026-11-29 09:44 KST 2A 건강 run: Step0 보정 0행(미실행), +40 신규 Shorts(35채널, 1채널당 ≤3), V8 total 1237; base 3bbbb41; 마지막 분야 health; next pets
 - 2026-11-29 10:30 KST 2B 건축·도시 미스터리 run (arch-new.json 변환, strict 11채널): Step0 보정 0행(미실행), +33 신규 Shorts(11채널, 구독 ≤4.3만·가입 ≤365일), 조회·길이는 arch-new.json 값, 좋아요 null; V8 total 1270; 분야 순환 미착수; next pets
 - 2026-11-29 11:50 KST 2A 요리 run: Step0 보정 0행(미실행), +40 신규 Shorts(37채널, 채널당 ≤2·구독 1M 미만), V8 total 1335; 마지막 분야 cooking; commit b5b832a; next fitness
+- 2026-11-29 11:55 KST 1A 운동 run: Step0 보정 0행(미실행), +40 신규 Shorts(40채널, 채널당 1·구독 1M 미만, 이상치 표시 3행), V8 total 1375; 마지막 분야 fitness; next real estate
