@@ -59,4 +59,18 @@
 - 2026-11-29 01:22 KST 2B 건축·도시 미스터리 run (arch-new.json 없음, 직접 검색): Step0 보정 0행(미실행), +14 신규 Shorts(2채널: Built Mysteries 49.3K·Cutaway Home 7.81K, 100k+ 상위 3+최근 4), V8 total 1197; base b872f22; 분야 순환 미착수(health 대기); next health
 - 2026-11-29 09:44 KST 2A 건강 run: Step0 보정 0행(미실행), +40 신규 Shorts(35채널, 1채널당 ≤3), V8 total 1237; base 3bbbb41; 마지막 분야 health; next pets
 - 2026-11-29 10:30 KST 2B 건축·도시 미스터리 run (arch-new.json 변환, strict 11채널): Step0 보정 0행(미실행), +33 신규 Shorts(11채널, 구독 ≤4.3만·가입 ≤365일), 조회·길이는 arch-new.json 값, 좋아요 null; V8 total 1270; 분야 순환 미착수; next pets
-- 2026-11-29 11:10 KST 2A 반려동물 run: Step0 보정 0행(미실행), +25 신규 Shorts(25채널, 구독<100만, 이상치 표시 포함), V8 total 1295; base 3531d9a; 마지막 분야 pets; next cooking
+- 2026-11-29 11:50 KST 2A 요리 run: Step0 보정 0행(미실행), +40 신규 Shorts(37채널, 채널당 ≤2·구독 1M 미만), V8 total 1335; 마지막 분야 cooking; commit b5b832a; next fitness
+- 2026-11-29 11:55 KST 1A 운동 run: Step0 보정 0행(미실행), +40 신규 Shorts(40채널, 채널당 1·구독 1M 미만, 이상치 표시 3행), V8 total 1375; 마지막 분야 fitness; next real estate
+- 2026-11-29 12:05 KST 1A 부동산 run: Step0 보정 0행(미실행), +40 신규 Shorts(40채널, 채널당 1, 구독자 null), V8 total 1415; 마지막 분야 real estate; next side-hustle
+- 2026-11-29 12:30 KST 1A 부동산·부업·개인금융 run: Step0 보정 0행(미실행), +29 신규 Shorts(29채널, 병합 충돌 후 재병합), V8 total 1481; 마지막 분야 real estate; commit 1cf0814; next language learning
+- 2026-11-29 12:45 KST 2C 육아 run: Step0 보정 0행(null 없음), +38 신규 Shorts(38채널, subs/joinDate/chVideos 채움, 이상치 4건 표시), V8 total 1559; 마지막 분야 parenting; commit e8e67ee; next psychology
+- 2026-11-29 29/11 KST 2C 건강 팁 run: Step0 chVideos null 40행 보정, +40 신규 Shorts(40채널), V8 total 1559; PR #71; 병합 main SHA f7f736f; next psychology
+- 2026-11-29 KST 2A 심리 run: Step0 보정 0행, +40 신규 Shorts(채널당 ≤2, 구독 1M 미만, 이상치 3행), V8 total 1599; PR #73; main d741d0a; 마지막 분야 psychology; next trivia
+- 어학 1A +40 (1481→1521, PR #68)
+- 육아 2C +38 (1521→1559, PR #69)
+- 2026-11-29 13:57 KST 2A 심리 run: Step0 보정 0행(null 없음), +40 신규 Shorts(40채널, 구독 1M 미만), V8 total 1639; PR #75; 병합 main SHA 8258d8532e97ed863b72b81f001179f51d871a8b; next trivia
+- 2026-11-29 KST 2A 심리 run: Step0 보정 0행(null 없음), +23 신규 Shorts(23채널, 구독 1M 미만; 동시 실행과 17건 중복 제외), V8 total 1662; 병합 main SHA c8eeeaaeaf93f27badb9d25f22651473830b90a5; 마지막 분야 psychology; next trivia
+- 2026-11-29 KST 2A 상식 run: Step0 보정 0행, +40 신규 Shorts(40채널, 구독 1M 미만, 채널당 1), V8 total 1679; PR #79; main 0cd00c6; 마지막 분야 trivia; next space
+- 2026-11-29 KST 2A 자연 run: +31 신규 Shorts(31채널, 구독 1M 미만), V8 total 1762; PR #84; main 4a32106; 마지막 분야 nature; next fashion
+- 2026-11-29 KST 2A 패션 run: +40 신규 Shorts(40채널, 구독 1M 미만), V8 total 1802; PR #87; main 3236201; 마지막 분야 fashion; next home
+- 2026-11-29 KST 2A 홈 run: +21 신규 Shorts(21채널, 구독 1M 미만), V8 total 1823; PR #89; main af67959; 마지막 분야 home; next DIY/crafts
