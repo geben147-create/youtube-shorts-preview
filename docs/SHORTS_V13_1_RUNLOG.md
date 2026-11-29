@@ -71,3 +71,4 @@
 - 2026-11-29 13:57 KST 2A 심리 run: Step0 보정 0행(null 없음), +40 신규 Shorts(40채널, 구독 1M 미만), V8 total 1639; PR #75; 병합 main SHA 8258d8532e97ed863b72b81f001179f51d871a8b; next trivia
 - 2026-11-29 KST 2A 심리 run: Step0 보정 0행(null 없음), +23 신규 Shorts(23채널, 구독 1M 미만; 동시 실행과 17건 중복 제외), V8 total 1662; 병합 main SHA c8eeeaaeaf93f27badb9d25f22651473830b90a5; 마지막 분야 psychology; next trivia
 - 2026-11-29 KST 2A 상식 run: Step0 보정 0행, +40 신규 Shorts(40채널, 구독 1M 미만, 채널당 1), V8 total 1679; PR #79; main 0cd00c6; 마지막 분야 trivia; next space
+- 2026-11-29 KST 2A 우주 run: Step0 보정 0행, +29 신규 Shorts(29채널, 구독 1M 미만, subs/joinDate/chVideos 채움), V8 total 1731; PR #82; main 3b3e4c2; 마지막 분야 space; next nature
