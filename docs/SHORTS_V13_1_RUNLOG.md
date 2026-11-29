@@ -89,3 +89,4 @@
 - 2026-11-29 21:13 KST · 섹터 RSS 교차검증(2C 중심) · 신규 33편/11채널 · 누적 V8 2425 · merge 500e38d · 차단 없음 · 다음 섹터 펫/생산성
 - 2026-11-29 21:27 KST | 혼합(캐시 채널) | 2C(채널 RSS) | 신규 35편/15채널 | 누적 V8 2460 | 병합 main SHA dd9b820 | PR #145 | 차단: REPL의 youtube fetch 실패, 탭 evaluate로 우회 | 다음: 건강팁/시니어 금융
 - 2026-11-29 21:31 KST | 혼합(캐시 채널) | 2C(채널 RSS) | 신규 65편/22채널 | part 파일 collected-v8-part-01.json(collected-v8.json 2576행 불변) | 병합 SHA 766028b | PR #151 | 차단: REPL fetch 실패, 탭 evaluate로 우회 | 다음: 건강팁/시니어 금융
+- 2026-11-29 21:45 KST 2C 혼합(캐시 채널) run: +138 신규 Shorts(19채널, 구독 1M 미만); part file collected-v8-part-02.json; PR #153; main eda02ba; blocker 없음; next 다음 순환 분야
