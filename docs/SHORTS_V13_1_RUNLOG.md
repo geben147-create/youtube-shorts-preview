@@ -56,3 +56,4 @@
 - Next (routine jNqJl1XQYsmDsojB, every 1 min, lock-protected): rotate 1A→2A→2B→2C, ~30–40 new per run, append to collected-v8.json. Last category done by parent: 2C → next 1A.
 - 2026-11-29 00:19 KST 2A routine run: +44 new per-video Shorts (44 channels, 5M+ views), V8 total 1097; commit 1207147 (PR #37); next 2B
 - 2026-11-29 00:26 KST 2B routine run: +46 new Shorts (7 channels, ≤365d·≤50k subs·100k+ hit + recent 4; 13 flagged 이상치), V8 total 1143; base 605d91f; next 2C
+- 2026-11-29 01:22 KST 2B 건축·도시 미스터리 run (arch-new.json 없음, 직접 검색): Step0 보정 0행(미실행), +14 신규 Shorts(2채널: Built Mysteries 49.3K·Cutaway Home 7.81K, 100k+ 상위 3+최근 4), V8 total 1197; base b872f22; 분야 순환 미착수(health 대기); next health
