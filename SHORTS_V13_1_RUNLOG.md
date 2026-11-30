@@ -84,3 +84,4 @@
 - 2026-11-30 00:15 KST 2A RSS 캐시 채널 혼합 run: +50 신규 Shorts(14채널, 구독 1M 미만); part 파일 collected-v8-part-33.json; PR #212; main 461efda; collected-v8.json 불변(2576); 블로커 없음; next 반려동물/생산성 순환
 - 2026-11-30 00:25 KST 2A RSS 캐시 채널 혼합 run: +50 신규 Shorts(31채널, 구독 1M 미만); part 파일 collected-v8-part-36.json; PR #219; main 41efece; collected-v8.json 불변(2576); 블로커 없음; next 반려동물/생산성 순환
 - 2026-11-30 13:33 KST 2A RSS 캐시 채널 혼합 run: +77 신규 Shorts(22채널, 구독 1M 미만); part 파일 collected-v8-part-50.json; PR #243; main a5e770b; collected-v8.json 불변(2576); 블로커 없음; next 반려동물/생산성 순환
+- 2026-11-30 14:10 KST | 건강·생활 혼합 | 2A | 신규 49편/14채널 | collected-v8-part-57.json | merge 61107f1 | 블로커 없음 | 다음: 시니어 금융
