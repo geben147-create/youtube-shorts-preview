@@ -136,3 +136,4 @@
 - 2026-11-30 15:51 KST | 캐시 채널 RSS(60곳 점검) | 2A | 신규 69편/16채널 | collected-v8-part-58.json(collected-v8.json 불변) | PR#259 merge 1cbb678 | 차단 없음 | 다음: 여행 꿀팁
 - 2026-11-30 16:0x KST | 캐시 채널 RSS(400곳 점검, 혼합) | 2B | 신규 50편/25채널 | collected-v8-part-60.json(collected-v8.json 불변) | PR#264 merge dec26ac | 차단 없음 | 다음: 여행 꿀팁
 - 2026-11-30 16:2x KST | 캐시 채널 RSS(200곳 점검) | 2A 여행 꿀팁 | 신규 50편/23채널 | collected-v8-part-61.json(collected-v8.json 불변, 2576행) | PR#266 merge 11024fe | 차단 없음 | 다음: AI 도구
+- 2026-11-30 16:2x KST | 캐시 채널 RSS(200곳 점검, 혼합) | 2A | 신규 31편/19채널 | collected-v8-part-62.json(collected-v8.json 불변) | PR#268 merge f12b61c | 차단 없음 | 다음: AI 도구
