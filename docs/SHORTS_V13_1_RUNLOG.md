@@ -118,3 +118,4 @@
 - 2026-11-30 00:4x KST | 채널 RSS 재수집(분야 혼합) | 2A | 신규 47편/15채널 | collected-v8-part-39.json | PR#224 278c39f | blocker 없음 | 다음: 건강 팁
 - 2026-11-30 12:43 KST | 기존 채널 RSS 혼합 | 2A | 신규 57편/14채널 | collected-v8-part-40.json | merge 1852fce | blocker 없음 | 다음: 건강 팁
 - 2026-11-30 12:58 KST | 기존 채널 RSS 혼합 | 2A | 신규 77편/채널 약 40 | collected-v8-part-41.json | 병합 f976177 | 차단 없음(서버 fetch는 막혀 브라우저 내 /shorts 확인) | 다음: 건강 팁
+- 2026-11-30 12:59 KST | 기존 채널 RSS 혼합 | 2A | 신규 45편/45채널 | collected-v8-part-42.json | merge da23a0f | blocker 없음(브라우저 컨텍스트 fetch 사용) | 다음: 건강 팁
