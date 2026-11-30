@@ -147,3 +147,4 @@
 - 2026-11-30 07:59Z | 혼합(캐시 채널 RSS) | 2A | 신규 37편/18채널 | collected-v8-part-70.json | PR #286 f374253 | 없음 | 다음: 건강 팁
 - 2026-11-30T09:57Z | 혼합(캐시 채널 RSS) | 2A | 신규 30편/21채널 | collected-v8-part-71.json | 99a3fa2 | blocker: 없음 | next: 2B
 2026-11-30T11:06Z | 혼합(캐시 채널 RSS) | 2A | 신규 45편/29채널 | collected-v8-part-72.json | PR #290 d96f67d | blocker: 없음 | next: 2B
+2026-11-30T11:10Z | 혼합(캐시 채널 RSS) | 2A | 신규 50편/34채널 | collected-v8-part-73.json | PR #292 f7d4468 | blocker: 없음 | next: 2B
