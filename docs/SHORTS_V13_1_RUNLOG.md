@@ -116,3 +116,4 @@
 - 2026-11-30 00:3x KST RSS 캐시 채널 혼합 2A run: +53 신규 Shorts(16채널), collected-v8-part-37.json, PR #221 merge 2a941e5, 차단 없음; next 건강 팁
 - 2026-11-30 00:40 KST | 런 qbeVZNDeo8t5rsa6 | 분야 RSS 캐시 채널 혼합 | 2A | 신규 50편/21채널 | collected-v8-part-38.json | 병합 SHA c1f245a(c1f245a63a456f3a12abdb4c74467beba5dc3697) | 차단 없음(브라우저 컨텍스트 fetch 사용) | 다음: 건강/시니어 금융 순환
 - 2026-11-30 00:4x KST | 채널 RSS 재수집(분야 혼합) | 2A | 신규 47편/15채널 | collected-v8-part-39.json | PR#224 278c39f | blocker 없음 | 다음: 건강 팁
+- 2026-11-30 12:43 KST | 기존 채널 RSS 혼합 | 2A | 신규 57편/14채널 | collected-v8-part-40.json | merge 1852fce | blocker 없음 | 다음: 건강 팁
