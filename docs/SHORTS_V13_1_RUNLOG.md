@@ -150,3 +150,4 @@
 2026-11-30T11:10Z | 혼합(캐시 채널 RSS) | 2A | 신규 50편/34채널 | collected-v8-part-73.json | PR #292 f7d4468 | blocker: 없음 | next: 2B
 2026-11-30T11:2xZ | 혼합(캐시 채널 RSS) | 2B | 신규 50편/27채널 | collected-v8-part-74.json | PR #294 e051333 | blocker: 없음 | next: 2C
 2026-11-30T11:2xZ | 혼합(캐시 채널 RSS) | 2C | 신규 50편/24채널 | collected-v8-part-75.json | PR #296 5e257ad | blocker: 없음 | next: 1A
+2026-11-30T13:51Z | 혼합(캐시 채널 RSS) | 1A | 신규 50편/12채널 | collected-v8-part-76.json | PR #298 c9c1441 | blocker: 없음 | next: 1A
