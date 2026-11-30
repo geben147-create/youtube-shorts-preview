@@ -126,3 +126,5 @@
 - 2026-11-30 13:3x KST | 기존 채널 RSS 혼합(캐시 채널 45곳 점검) | 2A | 신규 38편/8채널 | collected-v8-part-48.json(collected-v8.json 불변) | PR#239 merge 19d9faf | 차단 없음(브라우저 내 /shorts 확인) | 다음: 금융(시니어)
 - 2026-11-30 13:4x KST | 채널 RSS 확장(캐시 채널 70곳 점검) | 2A | 신규 45편/14채널 | collected-v8-part-49.json(collected-v8.json 불변) | PR#241 merge 8b6a62d | 차단 없음(브라우저 내 /shorts 확인) | 다음: 금융(시니어)
 - 2026-11-30 13:5x KST | 채널 RSS 확장(캐시 채널 400곳 점검) | 2A | 신규 45편/19채널 | collected-v8-part-51.json(collected-v8.json 불변) | PR#245 merge f2519e8 | 차단 없음(브라우저 내 /shorts 확인) | 다음: 금융(시니어)
+
+- 2026-11-30 13:5x KST | 캐시 채널 RSS(30곳 점검) | 2C | 신규 42편/12채널 | collected-v8-part-52.json(collected-v8.json 불변) | PR#247 merge 8bc66f6 | 차단 없음(브라우저 내 /shorts 확인) | 다음: 금융(시니어)
