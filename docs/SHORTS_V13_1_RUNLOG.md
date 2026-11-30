@@ -144,3 +144,4 @@
 - 2026-11-30 16:4x KST | 캐시 채널 RSS(1079곳 점검) | 2A 어린이 교육 | 신규 48편/43채널 | collected-v8-part-66.json(collected-v8.json 불변, 2576행) | PR#277 merge ac61867 | 차단 없음 | 다음: 요리 팁
 - 2026-11-30 16:5x KST | 캐시 채널 RSS(120곳 점검) | 2A 요리 팁 | 신규 50편/22채널 | collected-v8-part-67.json(collected-v8.json 불변, 2576행) | PR#279 merge 92ebf86 | 차단 없음 | 다음: 반려동물
 - 2026-11-30 17:0x KST | 캐시 채널 RSS(120곳 점검) | 2A 생산성 | 신규 49편/16채널 | collected-v8-part-69.json(collected-v8.json 불변, 2576행) | PR#284 merge c85be78 | 차단 없음 | 다음: 역사/전쟁 그래픽
+- 2026-11-30 07:59Z | 혼합(캐시 채널 RSS) | 2A | 신규 37편/18채널 | collected-v8-part-70.json | PR #286 f374253 | 없음 | 다음: 건강 팁
